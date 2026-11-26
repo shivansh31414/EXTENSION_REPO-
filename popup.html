@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review Truth Check</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="mark">RT</span>
+      <div>
+        <h1>Review Truth Check</h1>
+        <p>Local model analysis</p>
+      </div>
+    </header>
+    <label for="review">Review text</label>
+    <textarea id="review" placeholder="Select a review on the page, or paste it here..."></textarea>
+    <div class="actions">
+      <button id="extract" class="secondary" type="button">Use page review</button>
+      <button id="check" type="button">Check review</button>
+    </div>
+    <p id="status" class="status" role="status">Ready</p>
+    <section id="result" class="result" hidden>
+      <div class="result-heading">
+        <span id="verdict"></span>
+        <strong id="confidence"></strong>
+      </div>
+      <div class="meter"><span id="meter-fill"></span></div>
+      <p id="explanation"></p>
+    </section>
+    <footer>Predictions run on your computer at 127.0.0.1.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
