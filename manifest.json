@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Review Truth Check",
+  "version": "1.0.0",
+  "description": "Check a product review for signals associated with fake reviews.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://127.0.0.1:8765/*", "http://localhost:8765/*"],
+  "action": {
+    "default_title": "Check review",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
