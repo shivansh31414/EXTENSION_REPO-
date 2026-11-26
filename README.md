@@ -2,10 +2,15 @@
 
 A local-first machine learning system and Chrome/Edge Manifest V3 browser extension that detects whether a product review is **Likely real (`OR`)** or **Likely fake (`CG`)**. All inference runs locally on your machine via a FastAPI server—review text never leaves your computer.
 
+[![Watch the Demo](https://cdn.loom.com/sessions/thumbnails/066bbf65c58143abb6266ef827e396c3-with-play.gif)](https://www.loom.com/share/066bbf65c58143abb6266ef827e396c3)
+
+> 📹 **Walkthrough Video:** [Watch the demo on Loom](https://www.loom.com/share/066bbf65c58143abb6266ef827e396c3)
+
 ---
 
 ## Table of Contents
 
+- [Video Walkthrough](#video-walkthrough)
 - [Project Structure](#project-structure)
 - [Architecture Overview & UML Diagrams](#architecture-overview--uml-diagrams)
   - [Component Architecture](#component-architecture)
@@ -19,6 +24,16 @@ A local-first machine learning system and Chrome/Edge Manifest V3 browser extens
   - [1. Run the Local Model Server](#1-run-the-local-model-server)
   - [2. Install the Browser Extension](#2-install-the-browser-extension)
 - [API Reference](#api-reference)
+
+---
+
+## Video Walkthrough
+
+Check out the full walkthrough showing how the browser extension interacts with the local FastAPI model server:
+
+[![Watch the Demo Walkthrough](https://cdn.loom.com/sessions/thumbnails/066bbf65c58143abb6266ef827e396c3-with-play.gif)](https://www.loom.com/share/066bbf65c58143abb6266ef827e396c3)
+
+👉 **[Watch the video on Loom](https://www.loom.com/share/066bbf65c58143abb6266ef827e396c3)**
 
 ---
 
